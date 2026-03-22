@@ -1,0 +1,19 @@
+{
+  "global": {
+    "dsn": "SQLITE_LOCAL",
+    "db_path": "C:/Users/seblondo/Documents/Prueba tecnica/vaui-prueba-tecnica/banco.db",
+    "ruta_obligaciones": "C:/Users/seblondo/Documents/Prueba tecnica/obligaciones_clientes.xlsx",
+    "ruta_tasas": "C:/Users/seblondo/Documents/Prueba tecnica/tasas.xlsx",
+    "useSparky": false,
+    "useHelper": false,
+    "waitPeriod": 1
+  },
+
+  "CrearTablas": {
+    "carpeta": "crear_tablas"
+  }
+}
+
+
+
+

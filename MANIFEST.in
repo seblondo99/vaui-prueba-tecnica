@@ -1,0 +1,4 @@
+include src/vaui_prueba_tecnica/static/*.json
+include src/vaui_prueba_tecnica/static/sql/ExtractTransformLoad/*.sql
+include versioneer.py
+include src/vaui_prueba_tecnica/_version.py
